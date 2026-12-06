@@ -1,0 +1,10 @@
+# Netlify configuration for the QloApps repository preview.
+#
+# QloApps itself is a PHP + MySQL application and cannot execute on Netlify,
+# which serves static assets and JavaScript runtimes. The `public/` directory
+# holds a static overview site for the project and is the only thing published.
+# The full application must be hosted on a PHP-capable server (see
+# public/index.html, section "Put it on a server").
+
+[build]
+  publish = "public"
