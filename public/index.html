@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QloApps — Open-source hotel booking platform</title>
+<meta name="description" content="QloApps is a free, open-source hotel reservation and property management platform. PHP · Smarty · MySQL. Launch, showcase and manage your hotel bookings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Karla:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="masthead reveal">
+  <div class="mast-row">
+    <span class="kicker">Open-source hotel commerce</span>
+    <span class="kicker mono">OSL-3.0 · est. Webkul</span>
+  </div>
+  <hr class="rule">
+</header>
+
+<main class="sheet">
+
+  <section class="hero">
+    <div class="hero-key">
+      <span class="stamp">guest key · room 01</span>
+      <h1>Run your hotel<br><em>on your own terms.</em></h1>
+      <p class="lede">QloApps is a free, open-source reservation system and booking engine for hotels of every size — launch your website, showcase the property, take and manage bookings, all from one dashboard you host yourself.</p>
+      <div class="actions">
+        <a class="btn solid" href="https://demo.qloapps.com" target="_blank" rel="noopener">Open live demo</a>
+        <a class="btn ghost" href="https://docs.qloapps.com" target="_blank" rel="noopener">Read the docs</a>
+        <a class="btn ghost" href="https://github.com/Qloapps/QloApps" target="_blank" rel="noopener">Source on GitHub</a>
+      </div>
+    </div>
+    <div class="hero-card" aria-hidden="true">
+      <div class="card-face">
+        <div class="card-row"><span>QLOAPPS</span><span>REG. CARD</span></div>
+        <div class="card-perf">
+          <span class="perf a"></span><span class="perf b"></span><span class="perf c"></span>
+        </div>
+        <div class="card-line"><small>GUEST</small><strong>Your hotel business</strong></div>
+        <div class="card-line"><small>ROOMS</small><strong>Front desk · Housekeeping</strong></div>
+        <div class="card-line"><small>STAY</small><strong>Booking engine → Checkout</strong></div>
+        <div class="card-barcode" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ledger">
+    <header class="sec-head reveal">
+      <span class="index">01</span>
+      <h2>The daily register</h2>
+      <p>Everything the front desk and the back office ask for, in one codebase you control.</p>
+    </header>
+    <ol class="register">
+      <li><span class="no mono">i</span><span class="item">Hotel website &amp; room showcase</span><span class="dots"></span><span class="note">Themes, gallery, amenities</span></li>
+      <li><span class="no mono">ii</span><span class="item">Booking engine</span><span class="dots"></span><span class="note">Real-time availability &amp; rates</span></li>
+      <li><span class="no mono">iii</span><span class="item">Front desk operations</span><span class="dots"></span><span class="note">Check-in · Check-out · Housekeeping</span></li>
+      <li><span class="no mono">iv</span><span class="item">Orders, invoices &amp; payments</span><span class="dots"></span><span class="note">Gateways via payment modules</span></li>
+      <li><span class="no mono">v</span><span class="item">Guest management</span><span class="dots"></span><span class="note">Profiles, stays, history</span></li>
+      <li><span class="no mono">vi</span><span class="item">Modules &amp; addons</span><span class="dots"></span><span class="note">Hook-based, no core edits</span></li>
+      <li><span class="no mono">vii</span><span class="item">Multi-language &amp; currency</span><span class="dots"></span><span class="note">Translate every string</span></li>
+      <li><span class="no mono">viii</span><span class="item">Webservice API</span><span class="dots"></span><span class="note">REST endpoints built in</span></li>
+    </ol>
+  </section>
+
+  <section class="specs">
+    <header class="sec-head reveal">
+      <span class="index">02</span>
+      <h2>Under the hood</h2>
+    </header>
+    <div class="spec-grid">
+      <div class="spec-block reveal">
+        <h3 class="kicker">Stack</h3>
+        <ul class="spec-list mono">
+          <li>PHP 8.2 – 8.5</li>
+          <li>MySQL 5.7 – 8.4 / MariaDB</li>
+          <li>Smarty 3 templates</li>
+          <li>jQuery front end</li>
+          <li>MVC + hook-based modules</li>
+        </ul>
+      </div>
+      <div class="spec-block reveal">
+        <h3 class="kicker">Server requirements</h3>
+        <ul class="spec-list mono">
+          <li>Apache 2.x / Nginx / IIS</li>
+          <li>memory_limit 128M</li>
+          <li>upload_max_filesize 16M</li>
+          <li>PDO_MySQL · cURL · OpenSSL</li>
+          <li>SOAP · GD · SimpleXML · DOM · Zip · Phar</li>
+        </ul>
+      </div>
+      <div class="spec-block reveal">
+        <h3 class="kicker">Layout of the code</h3>
+        <ul class="spec-list mono">
+          <li>classes/ — models on ObjectModel</li>
+          <li>controllers/ — front &amp; admin</li>
+          <li>modules/ — isolated features</li>
+          <li>override/ — core class overrides</li>
+          <li>themes/ — Smarty templates</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="deploy">
+    <header class="sec-head reveal">
+      <span class="index">03</span>
+      <h2>Put it on a server</h2>
+      <p>QloApps is a classic PHP + MySQL application. It needs a host that runs both — pick whichever suits the property.</p>
+    </header>
+    <div class="paths">
+      <article class="path reveal">
+        <span class="mono room-no">RM&nbsp;101</span>
+        <h3>Docker image</h3>
+        <p>The fastest route from zero to a running lobby. Official image maintained for QloApps.</p>
+        <code class="mono">docker pull webkul/qloapps_docker</code>
+      </article>
+      <article class="path reveal">
+        <span class="mono room-no">RM&nbsp;102</span>
+        <h3>Classic LAMP host</h3>
+        <p>Any shared or dedicated host with PHP 8.2+ and MySQL 5.7+. Upload, point the installer at an empty database, done.</p>
+        <a class="textlink" href="https://qloapps.com/install-qloapps/" target="_blank" rel="noopener">Installation guide →</a>
+      </article>
+      <article class="path reveal">
+        <span class="mono room-no">RM&nbsp;103</span>
+        <h3>Your own machine</h3>
+        <p>XAMPP, WampServer or EasyPHP on Windows, Mac or Linux for development and evaluation.</p>
+        <a class="textlink" href="https://qloapps.com/download/" target="_blank" rel="noopener">Download package →</a>
+      </article>
+    </div>
+    <aside class="netlify-note reveal">
+      <strong>About this page</strong>
+      <p>You are viewing a static overview hosted on Netlify, which serves static sites and JavaScript runtimes. The full QloApps application — installer, admin panel, booking engine — needs a PHP 8.2–8.5 + MySQL environment, so it lives on one of the hosts above, not here.</p>
+    </aside>
+  </section>
+
+</main>
+
+<footer class="colophon">
+  <hr class="rule">
+  <div class="foot-row">
+    <span class="mono">QloApps · open-source hotel commerce</span>
+    <nav class="foot-links">
+      <a href="https://demo.qloapps.com" target="_blank" rel="noopener">Demo</a>
+      <a href="https://docs.qloapps.com" target="_blank" rel="noopener">Docs</a>
+      <a href="https://forums.qloapps.com" target="_blank" rel="noopener">Forum</a>
+      <a href="https://qloapps.com/addons/" target="_blank" rel="noopener">Addons</a>
+      <a href="https://github.com/Qloapps/QloApps" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+  <div class="foot-row dim">
+    <span class="mono">Core: OSL-3.0 · Modules: AFL-3.0</span>
+    <span class="mono">Security issues: support@qloapps.com</span>
+  </div>
+</footer>
+
+</body>
+</html>
